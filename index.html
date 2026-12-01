@@ -175,7 +175,7 @@ function enviarWhatsApp(){
  msg+=`💳 *PAGAMENTO*\n*Forma:* ${pagamento}\n`;
  if(pagamento==='Dinheiro')msg+=`*Troco para:* ${troco||'Não informado'}\n`;
  msg+=`\n🙏 Obrigado por escolher a *HR Hot Dog e Açaiteria*! Aguardo a confirmação do pedido.`;
- const url=`https://wa.me/55389998896556?text=${encodeURIComponent(msg)}`;
+ const url=`https://wa.me/5538998896556?text=${encodeURIComponent(msg)}`;
  document.getElementById('readyNotice').style.display='block';
  window.open(url,'_blank','noopener');
 }
